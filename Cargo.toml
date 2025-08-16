@@ -1,0 +1,10 @@
+[package]
+name = "titanium-http-server"
+version = "0.1.0"
+edition = "2024"
+description = "Titanium HTTP Server"
+readme = "README.md"
+repository = "https://github.com/michaelbuerger/titanium-http-server"
+license-file = "LICENSE"
+
+[dependencies]
